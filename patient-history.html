@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Patient History | Doctor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">Patient History</h1>
+    <p class="subtitle">Previous prescriptions</p>
+
+    <div id="historyList" class="card-wrapper"></div>
+
+    <div class="back-link">
+      <a href="doctor-dashboard.html">← Back to Dashboard</a>
+    </div>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+  <!-- Project JS -->
+  <script src="firebase-config.js"></script>
+  <script src="patient-history.js"></script>
+
+</body>
+</html>
